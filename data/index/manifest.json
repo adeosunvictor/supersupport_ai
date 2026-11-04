@@ -3,8 +3,8 @@
   "embedding_backend": "fastembed",
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
   "embedding_dimensions": 384,
-  "articles": 122,
-  "chunks": 336,
-  "source_hash": "891889313280b66a31c43847b7f8e055b95c2478cd4fbd23b945759e702e7e47",
-  "indexed_at": "2026-10-30T22:26:42.954035+00:00"
+  "articles": 121,
+  "chunks": 333,
+  "source_hash": "0fa4f4e91f7ae355062a5bc36ac6076b5d65bd074d5f30b63afdabf0b7e14404",
+  "indexed_at": "2026-11-04T19:50:24.360644+00:00"
 }
