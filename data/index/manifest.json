@@ -4,7 +4,7 @@
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
   "embedding_dimensions": 384,
   "articles": 133,
-  "chunks": 387,
-  "source_hash": "4d4a06aa2c9d34a408519939a68d3bb7b9c1c61d0b3a7fb6701b26b6521e5e6a",
-  "indexed_at": "2026-12-26T06:04:07.041032+00:00"
+  "chunks": 388,
+  "source_hash": "ad2b679977cecbda840873506e42ec8ab1dbbb2abb1370454df6e1224149f20c",
+  "indexed_at": "2026-12-31T06:37:27.340189+00:00"
 }
